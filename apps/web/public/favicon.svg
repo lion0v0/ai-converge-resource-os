@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AI Resource OS">
+  <rect width="64" height="64" rx="14" fill="#080d11"/>
+  <path fill="#132026" d="M12 14h40v36H12z"/>
+  <path fill="#1e333a" d="M18 20h20v4H18zm0 10h28v4H18zm0 10h16v4H18z"/>
+  <path fill="#41d6c3" d="M44 18h6v6h-6z"/>
+  <path fill="#f2b84b" d="M44 30h6v6h-6z"/>
+  <path fill="#5d7480" d="M44 42h6v6h-6z"/>
+  <path fill="none" stroke="#41d6c3" stroke-linecap="round" stroke-width="2.5" d="M20 52c8-7 16-7 24 0"/>
+</svg>

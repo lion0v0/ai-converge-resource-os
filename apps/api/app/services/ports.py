@@ -1,0 +1,29 @@
+from __future__ import annotations
+
+from typing import Any, Protocol
+
+
+class AuditPort(Protocol):
+    def append(self, event: Any) -> Any: ...
+
+
+class ManifestPort(Protocol):
+    def select_resources(self, resource_ids: list[str] | None = None) -> list[Any]: ...
+
+    def save_validation(self, validation: Any) -> Any: ...
+
+    def write_export(self, manifest: Any, filename: str) -> str: ...
+
+
+class RunPort(Protocol):
+    def get_run(self, run_id: str) -> Any | None: ...
+
+    def save_run(self, run: Any) -> Any: ...
+
+    def list_events(self, run_id: str) -> list[Any]: ...
+
+
+class ArchivePort(Protocol):
+    def get_record(self, archive_id: str) -> Any | None: ...
+
+    def verify(self, record: Any) -> list[Any]: ...

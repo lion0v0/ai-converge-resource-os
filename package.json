@@ -1,0 +1,21 @@
+{
+  "name": "ai-converge-resource-os",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "apps/web"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace apps/web run dev -- --host 127.0.0.1 --port 5173",
+    "build:web": "npm --workspace apps/web run build",
+    "lint:web": "npm --workspace apps/web run lint",
+    "test:web": "npm --workspace apps/web run test",
+    "preview:web": "npm --workspace apps/web run preview",
+    "dev:api": ".\\.venv\\Scripts\\python.exe -m uvicorn app.main:app --app-dir apps/api --reload --host 127.0.0.1 --port 8002",
+    "test:api": ".\\.venv\\Scripts\\python.exe -m pytest apps/api/tests -v"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
